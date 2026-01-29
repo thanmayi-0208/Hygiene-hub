@@ -1,0 +1,16 @@
+credintials.txt
+
+
+student login
+
+mail        : thanmayi@gmail.com
+password    : 123456
+
+
+
+warden login
+
+
+
+mail     : warden@gmail.com
+password : 123456
